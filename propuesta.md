@@ -171,14 +171,32 @@ El proyecto se organizará en etapas de desarrollo, priorizando el alcance míni
 A continuación se describen los bocetos de cada pantalla del juego y los assets gráficos previstos, generados como referencia visual del diseño esperado. *(Insertar las imágenes correspondientes de la propuesta original al publicar esta página en la Wiki.)*
 
 - **Figura 1 – Menú principal:** logo de Katapum, campos de ingreso de nombre e IP del servidor, y botones Conectar / Hostear.
+
+<img width="1536" height="1024" alt="01-menu-principal" src="https://github.com/user-attachments/assets/3f9ff1ea-a194-44eb-b969-8b1e6d832966" />
+
 - **Figura 2 – Lobby:** lista de jugadores conectados con nombre, equipo y estado, ajustes de sala y botón "Iniciar partida" visible solo para el jugador que administra la sesión.
+
+<img width="1536" height="1024" alt="02-lobby" src="https://github.com/user-attachments/assets/5ac50b07-bd3f-4a4c-9d5e-a3fee864af8d" />
+
 - **Figura 3 – Pantalla de juego (in-game):** vista top-down con ambos tanques en el mapa, proyectiles en vuelo, HUD de vidas en los extremos superiores y cronómetro central.
+
+<img width="1536" height="1024" alt="03-pantalla-in-game" src="https://github.com/user-attachments/assets/11e0c942-7f95-46a2-9167-9ded10425b00" />
+
 - **Figura 4 – Fin de partida:** ganador destacado sobre el mapa, con botones "Volver a jugar" y "Volver al menú".
+
+<img width="1536" height="1024" alt="04-fin-de-partida" src="https://github.com/user-attachments/assets/9e3abc64-4c7e-4758-bb43-93a6de121ca5" />
+
 - **Figura 5 – Mapa de juego:** vista desde arriba con paredes de piedra indestructibles (gris), paredes de ladrillo (rojo, previstas como destructibles en el alcance deseable), arbustos, barriles y cajas de madera como elementos decorativos.
+
+<img width="1537" height="1023" alt="05-mapa-de-juego" src="https://github.com/user-attachments/assets/293d72da-f37a-4f1b-87ad-c0e1211d8406" />
+
 - **Figura 6 – Sprite del tanque:** estilo pixel art, vista top-down. Tanque verde para el Jugador 1; el Jugador 2 utilizará un color diferente (azul). El asset final se obtendrá de OpenGameArt.org; la fuente y licencia concreta se documentarán en el repositorio al momento de selección.
+
+<img width="1536" height="1024" alt="06-sprite-tanque" src="https://github.com/user-attachments/assets/82068efa-50fd-4ed0-a0dd-822091894516" />
+
 - **Figura 7 – Sprite del proyectil:** estilo pixel art, bola de fuego con estela que indica dirección de movimiento. El asset final se obtendrá de OpenGameArt.org; la fuente y licencia concreta se documentarán en el repositorio al momento de selección.
 
-*(Las imágenes originales de los bocetos seran agregadas aca en un futuro.)*
+<img width="1536" height="1024" alt="07-sprite-proyectil" src="https://github.com/user-attachments/assets/be1c5d76-be46-4327-b398-29a7bcd1df09" />
 
 ### 2.5 Otros aspectos a tener en cuenta
 
